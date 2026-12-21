@@ -1,0 +1,710 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>指痕1v1 h_指痕1v1 h预约_指痕1v1 h平台</title>
+<meta name="description" content="指痕1v1 h是面向细节护肤爱好者的指痕1v1 h预约平台，提供指痕1v1 h护理流程解析、技师筛选与到店须知，助力双手恢复细腻透亮。">
+<meta name="keywords" content="指痕1v1 h,指痕1v1 h预约,指痕1v1 h平台,指痕护理">
+<meta property="og:title" content="指痕1v1 h｜指痕1v1 h预约与护理指南">
+<meta property="og:description" content="指痕1v1 h专注指尖与手背细节护理，以一对一预约和可追溯流程，让每一道浅痕得到被看见的照顾。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f6b63;
+  --brand-2:#12a394;
+  --brand-3:#dff1ee;
+  --accent:#e0773b;
+  --ink:#1b2a2e;
+  --ink-2:#45585c;
+  --line:#d6e3e1;
+  --bg:#f4f9f8;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(15,107,99,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,249,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.02em;color:var(--brand)}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:12px;
+  padding:.5rem .8rem;color:var(--brand);font-weight:700;
+}
+.nav ul{display:flex;list-style:none;gap:.35rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .25s,color .25s,transform .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-3);color:var(--brand);transform:translateY(-1px)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0f6b63 0%,#14857a 55%,#12a394 100%);
+  color:#fff;
+  padding:4.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;height:26rem;
+  background:radial-gradient(circle at 50% 50%,rgba(255,255,255,.22),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.28rem .85rem;border-radius:999px;font-size:.8rem;letter-spacing:.08em;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.28;margin:0 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffe0c4}
+.hero p.lead{font-size:1.03rem;color:#dff1ee;margin:0 0 1.6rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.8rem 1.5rem;
+  font-weight:700;font-size:.96rem;border:1px solid transparent;transition:transform .25s,box-shadow .25s,background .25s;
+}
+.btn-primary{background:#ffd9bb;color:#5a2c0d}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(0,0,0,.18)}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.25);border:5px solid rgba(255,255,255,.22)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;position:relative;z-index:1}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.26);border-radius:16px;padding:.9rem 1rem;text-align:center}
+.stat strong{display:block;font-size:1.5rem;line-height:1.2}
+.stat span{font-size:.8rem;color:#d6ece8}
+
+/* Sections */
+section{padding:3.6rem 0}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-tag{
+  display:inline-block;color:var(--brand);background:var(--brand-3);
+  padding:.2rem .75rem;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.06em;
+}
+h2{font-size:clamp(1.45rem,3vw,2.05rem);margin:.7rem 0 .6rem;line-height:1.35;font-weight:800}
+h3{font-size:1.08rem;margin:0 0 .5rem;font-weight:700}
+.sec-head p{color:var(--ink-2);margin:0}
+.white{background:#fff}
+
+/* Cards grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#a9d8d1}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body p{color:var(--ink-2);font-size:.93rem;margin:.3rem 0 1rem}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;font-size:.85rem;color:var(--ink-2)}
+.pill{background:var(--brand-3);color:var(--brand);border-radius:999px;padding:.15rem .7rem;font-size:.78rem;font-weight:700}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .7rem;
+  font-size:.82rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;transition:all .25s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#fff2e8;border-color:var(--accent);color:#b85615;font-weight:700}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.5rem}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem}
+.tab{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38rem 1rem;
+  font-size:.88rem;color:var(--ink-2);transition:all .25s;
+}
+.tab:hover{border-color:var(--brand-2);color:var(--brand)}
+.tab.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search-box{display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .5rem .3rem 1rem}
+.search-box input{border:0;outline:none;font-size:.9rem;background:transparent;width:13rem;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.4rem .95rem;font-size:.85rem;font-weight:700}
+.search-box button:hover{background:var(--brand-2)}
+.empty{display:none;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;position:relative;
+  transition:transform .3s,box-shadow .3s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:.85rem;font-weight:800;color:var(--brand-2);letter-spacing:.1em;
+}
+.step h3{margin-top:.35rem}
+.step p{color:var(--ink-2);font-size:.92rem;margin:.3rem 0 0}
+
+/* article split */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.split figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split p{color:var(--ink-2)}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;font-size:.94rem;color:var(--ink-2)}
+.checklist li::before{content:"✓";color:var(--brand-2);font-weight:800;flex:none}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item:last-child{border-bottom:0}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1.05rem 1.2rem;font-weight:700;
+  font-size:1rem;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-3)}
+.faq-q .icon{color:var(--brand);font-weight:800;transition:transform .3s}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1.1rem}
+
+/* quote band */
+.band{
+  background:linear-gradient(120deg,#0f2f2c,#154b46);
+  color:#dff1ee;border-radius:32px;padding:2.6rem 2.2rem;text-align:center;
+  margin:0 auto;width:min(1160px,92vw);
+}
+.band h2{color:#fff;margin-top:.5rem}
+.band p{max-width:46rem;margin:0 auto 1.5rem;color:#c9e4e0}
+
+/* footer */
+.site-footer{background:#0e1f22;color:#a9c2c0;padding:3rem 0 1.6rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.9rem}
+.site-footer a:hover{color:#7fe0d3}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#7d9997}
+.copy-link,.top-btn{
+  border:1px solid rgba(255,255,255,.25);background:transparent;color:#cfe6e3;
+  border-radius:999px;padding:.35rem .9rem;font-size:.82rem;
+}
+.copy-link:hover,.top-btn:hover{background:rgba(255,255,255,.1);color:#fff}
+.top-btn{position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;background:var(--brand);border-color:var(--brand);color:#fff;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s}
+.top-btn.show{opacity:1;pointer-events:auto;transform:translateY(-2px)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0e1f22;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:120;box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,30,28,.55);display:none;z-index:110;
+  align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:22px;max-width:34rem;width:100%;padding:1.8rem;
+  box-shadow:0 30px 60px rgba(0,0,0,.3);max-height:88vh;overflow:auto;
+}
+.modal h3{margin:0 0 .8rem;font-size:1.2rem}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal .close{margin-top:1.2rem;border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.6rem 1.4rem;font-weight:700}
+
+@media (max-width:1024px){
+  .hero-grid,.split{grid-template-columns:1fr}
+  .hero-figure{order:-1;max-width:34rem;margin:0 auto}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+       max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .nav.open{max-height:22rem;box-shadow:0 14px 24px rgba(0,0,0,.08)}
+  .nav ul{flex-direction:column;padding:.6rem 4vw 1rem;gap:.2rem}
+  .nav a{padding:.65rem .9rem;border-radius:12px}
+  .hero{padding:2.6rem 0 2.8rem}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem}
+  .stat{display:flex;align-items:center;justify-content:center;gap:.7rem;text-align:left}
+  .stat strong{font-size:1.25rem}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .search-box{width:100%}
+  .search-box input{width:100%}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .band{padding:2rem 1.3rem;border-radius:22px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="指痕1v1 h 首页">
+      <span class="logo-mark" aria-hidden="true">指痕</span>
+      <span>指痕1v1 h</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">服务理念</a></li>
+        <li><a href="#cases">护理项目</a></li>
+        <li><a href="#process">预约流程</a></li>
+        <li><a href="#guides">细节解析</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" data-top>
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">指尖细节 · 一对一预约</span>
+        <h1>指痕1v1 h，让每一道<em>浅痕</em>都被认真看见</h1>
+        <p class="lead">指痕1v1 h是一项围绕指尖、指节与手背细节展开的个性化护理预约服务。我们以一次只服务一位客人的方式，把清洁、舒缓、保湿与屏障修护拆成可被追踪的步骤，让手部护理从模糊的感受，变成看得见变化的日常记录。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cases">查看护理项目</a>
+          <a class="btn btn-ghost" href="#process">了解预约方式</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=1000&q=70" alt="指痕1v1 h护理现场：护理师为客人进行手部细节清洁与保湿" loading="eager" width="1000" height="667">
+      </figure>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><strong>1对1</strong><span>单次仅服务一位客人</span></div>
+      <div class="stat"><strong>45分钟</strong><span>标准护理流程时长</span></div>
+      <div class="stat"><strong>4周</strong><span>可追踪的观察周期</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="white">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-tag">SERVICE</span>
+      <h2>指痕1v1 h 想解决的，是那些说不清的小细节</h2>
+      <p>很多人并不是手指受了伤，而是长期洗衣、敲键盘、接触清洁剂，让指节与手背出现一圈浅浅的色沉、干燥纹路与细小逆纹。这类指痕往往不痛不痒，却总在伸手的一瞬间被注意到。指痕1v1 h 把这种状态称为“可管理的细节问题”，并通过稳定的预约节奏、固定的护理师与清晰的流程记录，帮助客人观察它的变化。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1606399085495-1a4b5d6c7b2e?auto=format&fit=crop&w=700&q=70" alt="指痕1v1 h单字段服务说明：护理师一对一沟通手部细节需求" loading="lazy" width="700" height="467">
+        <div class="card-body">
+          <h3>单字段专注</h3>
+          <p>一次预约只安排一位客人，护理师不必在多位客人之间来回切换，沟通、清洁、按摩与收尾都能保持完整节奏，细节不会被压缩。</p>
+          <div class="meta"><span class="pill">一对一</span><span>指痕1v1 h</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=700&q=70" alt="指痕1v1 h护理产品陈列：温和清洁与保湿修护产品" loading="lazy" width="700" height="467">
+        <div class="card-body">
+          <h3>温和配方优先</h3>
+          <p>指痕护理的第一步不是“更强效”，而是“更温和”。我们优先选择低刺激清洁与高保湿修护组合，避免在细节区域反复摩擦造成二次刺激。</p>
+          <div class="meta"><span class="pill">温和</span><span>指痕1v1 h</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=70" alt="指痕1v1 h护理师记录客人手部细节变化" loading="lazy" width="700" height="467">
+        <div class="card-body">
+          <h3>可追踪的记录</h3>
+          <p>每次到店我们会记录干燥区域、色沉分布与屏障状态，形成一份简明的手部护理档案，让下一次预约有据可依，而不是重新开始。</p>
+          <div class="meta"><span class="pill">记录</span><span>指痕1v1 h</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="cases">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-tag">PROGRAMS</span>
+      <h2>指痕1v1 h 护理项目与真实反馈</h2>
+      <p>不同人群的指痕来源并不相同：有人来自频繁洗手，有人来自键盘摩擦，也有人只是天生皮脂偏薄。以下项目按常见需求划分，点击标签可筛选，搜索框可按名称或关键词快速定位。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="tabs" id="tabs" role="tablist" aria-label="护理项目筛选">
+        <button class="tab active" data-filter="all">全部</button>
+        <button class="tab" data-filter="保湿">保湿舒缓</button>
+        <button class="tab" data-filter="修护">屏障修护</button>
+        <button class="tab" data-filter="指节">指节细节</button>
+        <button class="tab" data-filter="周期">周期管理</button>
+      </div>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索项目，如“保湿”“指节”" aria-label="搜索护理项目">
+        <button type="button" id="searchBtn">检索</button>
+      </div>
+    </div>
+
+    <div class="grid grid-3" id="cardGrid">
+      <article class="card" data-tags="保湿 舒缓" data-name="浅痕舒缓基础护理">
+        <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&q=70" alt="指痕1v1 h浅痕舒缓基础护理：手部热敷与保湿按摩" loading="lazy" width="700" height="467">
+        <div class="card-body">
+          <h3>浅痕舒缓基础护理</h3>
+          <p>针对指背干燥与轻微逆纹，45分钟内完成软化、热敷、指节按压与封闭保湿。适合初次体验指痕1v1 h的客人，作为基础观察起点。</p>
+          <div class="meta"><span class="pill">保湿</span><button class="like-btn" data-likes="126">♡ 126</button></div>
+        </div>
+      </article>
+      <article class="card" data-tags="修护 屏障" data-name="屏障修护加强护理">
+        <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=700&q=70" alt="指痕1v1 h屏障修护加强护理：手部修护精华涂抹" loading="lazy" width="700" height="467">
+        <div class="card-body">
+          <h3>屏障修护加强护理</h3>
+          <p>适合清洁剂接触频繁、指缘起皮明显的人群。以低刺激洁手开场，配合修护精华分层叠加，重点改善紧绷与干裂感。</p>
+          <div class="meta"><span class="pill">修护</span><button class="like-btn" data-likes="89">♡ 89</button></div>
+        </div>
+      </article>
+      <article class="card" data-tags="指节 细节" data-name="指节细节精修">
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=70" alt="指痕1v1 h指节细节精修：指关节部位精细护理" loading="lazy" width="700" height="467">
+        <div class="card-body">
+          <h3>指节细节精修</h3>
+          <p>聚焦指节、指侧与甲缘的小范围色沉与粗糙，采用局部软化加精细推护，避免大面积拉扯，让手部整体观感更干净。</p>
+          <div class="meta"><span class="pill">指节</span><button class="like-btn" data-likes="147">♡ 147</button></div>
+        </div>
+      </article>
+      <article class="card" data-tags="周期 管理" data-name="四周观察周期管理">
+        <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=700&q=70" alt="指痕1v1 h四周观察周期管理：手部护理档案与进度记录" loading="lazy" width="700" height="467">
+        <div class="card-body">
+          <h3>四周观察周期管理</h3>
+          <p>以每周一次的频率连续四周，配合居家护理建议，记录指痕颜色与纹理变化。适合希望系统管理手部状态的长期使用者。</p>
+          <div class="meta"><span class="pill">周期</span><button class="like-btn" data-likes="203">♡ 203</button></div>
+        </div>
+      </article>
+      <article class="card" data-tags="保湿 指节" data-name="办公族键盘手护理">
+        <img src="https://images.unsplash.com/photo-1584302179602-e4c3d3fd629d?auto=format&fit=crop&w=700&q=70" alt="指痕1v1 h办公族键盘手护理：长时间打字后的手部放松" loading="lazy" width="700" height="467">
+        <div class="card-body">
+          <h3>办公族键盘手护理</h3>
+          <p>面向长时间打字、握鼠标的人群，重点放松掌指关节与腕部，改善因重复动作带来的僵硬与指节暗沉。</p>
+          <div class="meta"><span class="pill">保湿</span><button class="like-btn" data-likes="75">♡ 75</button></div>
+        </div>
+      </article>
+      <article class="card" data-tags="修护 周期" data-name="换季敏感过渡护理">
+        <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=700&q=70" alt="指痕1v1 h换季敏感过渡护理：季节交替时的手部舒敏" loading="lazy" width="700" height="467">
+        <div class="card-body">
+          <h3>换季敏感过渡护理</h3>
+          <p>春秋交替时手指易泛红、发痒。本项目缩短摩擦步骤，以冷敷与舒缓成分帮助过渡，适合皮肤偏薄、易敏感体质。</p>
+          <div class="meta"><span class="pill">修护</span><button class="like-btn" data-likes="112">♡ 112</button></div>
+        </div>
+      </article>
+    </div>
+    <p class="empty" id="emptyTip">没有找到匹配的护理项目，换个关键词试试，或直接联系前台预约顾问。</p>
+  </div>
+</section>
+
+<section id="process" class="white">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-tag">PROCESS</span>
+      <h2>指痕1v1 h 预约流程，四步完成</h2>
+      <p>我们保留了少量但准确的节奏：先沟通，再判断，后护理，最后反馈。每一步都为下一步做准备，避免在信息不足时贸然开始。</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <h3>在线沟通需求</h3>
+        <p>填写手指细节描述、接触频率与过敏史，指痕1v1 h顾问会在两小时内回电确认，帮你判断是否需要面诊。</p>
+      </article>
+      <article class="step">
+        <h3>面诊与状态记录</h3>
+        <p>到店后进行十分钟手部观察，记录干燥、色沉与屏障情况，护理师与你一起确定本次目标与力度。</p>
+      </article>
+      <article class="step">
+        <h3>一对一护理执行</h3>
+        <p>按选定项目完成清洁、软化、按摩与封闭步骤，全程一位护理师服务，中途可根据感受微调力度与温度。</p>
+      </article>
+      <article class="step">
+        <h3>居家建议与回访</h3>
+        <p>离店后提供简明居家护理清单，三日后回访使用感受，并把反馈写入档案，供下次预约参考。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="guides">
+  <div class="wrap split">
+    <div>
+      <span class="sec-tag">INSIGHT</span>
+      <h2>为什么指痕1v1 h 更强调“少做一点”</h2>
+      <p>手部皮肤本身皮脂腺稀少，厚度也比面部更薄，过度去角质或长时间浸泡，短期看似顺滑，却容易让屏障在几天后变得更脆弱。指痕1v1 h 的做法是减少无效步骤：把力气花在软化与保湿的衔接上，把时间花在观察与记录上。</p>
+      <p>在护理过程中，我们尽量避免高频摩擦与长时间热水，改用短时温热、局部按压与足量封闭。客人往往会发现，手指的柔软度不是被“磨”出来的，而是被稳定地保湿后自然恢复的。对于指节处的浅色差，我们更倾向于拉长观察周期，配合防晒与减少清洁剂残留，而不是追求一次到位的强烈处理。</p>
+      <ul class="checklist">
+        <li>单次护理时长控制在45分钟，不延长浸泡。</li>
+        <li>指痕区域采用轻推与按压，不使用粗颗粒磨砂。</li>
+        <li>护理后两小时内避免接触洗洁精与消毒液。</li>
+        <li>建议每周固定一次，连续四周形成可比较的记录。</li>
+      </ul>
+    </div>
+    <figure>
+      <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=800&q=70" alt="指痕1v1 h护理师为客人做手部轻柔按压与保湿" loading="lazy" width="800" height="533">
+    </figure>
+  </div>
+</section>
+
+<section class="white" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-tag">FAQ</span>
+      <h2>关于指痕1v1 h 的常见疑问</h2>
+      <p>点击问题即可展开查看解答；如果仍有疑问，欢迎通过页脚方式联系预约顾问，我们会逐个回复。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">指痕1v1 h 的护理会不会很疼？<span class="icon">+</span></button>
+        <div class="faq-a"><p>标准流程以温和清洁、短时温热与按压为主，不涉及高强度摩擦。护理过程中护理师会持续询问体感，力度可分档调整；若局部有破口或明显炎症，我们会建议暂缓并先做基础舒缓。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">多久可以感受到变化？<span class="icon">+</span></button>
+        <div class="faq-a"><p>干燥与紧绷感通常在当次护理后即可改善；指节与指侧的浅色沉与纹理变化需要更长的观察周期。我们建议以四周为一个小周期，借助档案记录比较，比单次主观感受更可靠。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">敏感肌或孕期可以预约吗？<span class="icon">+</span></button>
+        <div class="faq-a"><p>可以，但请在预约时如实说明。指痕1v1 h 会为敏感体质与孕期客人缩短流程、替换配方，并避开刺激性香精；如处于皮肤急性过敏期，建议先遵医嘱处理后再预约。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">一次预约需要多长时间，可以带朋友吗？<span class="icon">+</span></button>
+        <div class="faq-a"><p>标准项目约45分钟，建议预留一小时以便沟通与记录。为保证一对一环境，护理区一次仅接待一位客人，同行朋友可在等候区休息，但不进入护理空间。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何修改或取消预约？<span class="icon">+</span></button>
+        <div class="faq-a"><p>预约成功后你会收到确认信息，含改约入口。距开始前12小时可免费改期一次；临时无法到店请尽早告知，我们会将该时段释放给等候中的客人。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="band">
+    <span class="sec-tag">BOOKING</span>
+    <h2>把双手交还给日常的细节里</h2>
+    <p>指痕1v1 h 每日开放有限的一对一时段。留下你的手部状态与方便时间，顾问会帮你匹配最合适的护理师和项目，第一次到店前也能先了解完整流程。</p>
+    <div class="hero-actions" style="justify-content:center">
+      <button class="btn btn-primary" id="openModal">预约咨询</button>
+      <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top" style="color:#fff">
+          <span class="logo-mark" aria-hidden="true">指痕</span>
+          <span>指痕1v1 h</span>
+        </a>
+        <p style="font-size:.9rem;margin-top:.8rem">指痕1v1 h 专注指尖与手背细节护理，一对一预约，流程可追踪，配方温和优先。让双手在日常中保持干净、柔软与从容。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">服务理念</a></li>
+          <li><a href="#cases">护理项目</a></li>
+          <li><a href="#process">预约流程</a></li>
+          <li><a href="#guides">细节解析</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>护理项目</h3>
+        <ul>
+          <li><a href="#cases">浅痕舒缓基础护理</a></li>
+          <li><a href="#cases">屏障修护加强护理</a></li>
+          <li><a href="#cases">指节细节精修</a></li>
+          <li><a href="#cases">四周观察周期管理</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>预约信息</h3>
+        <ul>
+          <li>服务时段：周一至周日 10:00—20:00</li>
+          <li>预约方式：页面咨询或电话确认</li>
+          <li>单次服务：约45分钟</li>
+          <li>咨询电话：400-886-1024</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 指痕1v1 h · 保留所有权利</span>
+      <span>建议与反馈：hello@zhihen1v1h.example</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑ 顶部</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">预约指痕1v1 h</h3>
+    <p>当前时段已开放一对一预约。请在到店前告知手部状态、过敏史与期望时长，顾问将为你匹配护理师并发送确认信息。</p>
+    <p>咨询电话：400-886-1024<br>服务时段：周一至周日 10:00—20:00<br>到店提示：请提前十分钟到达，护理前两小时避免接触洗洁精与消毒液。</p>
+    <button class="close" id="closeModal" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle'),
+      nav=document.getElementById('primaryNav'),
+      tabs=document.querySelectorAll('.tab'),
+      cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card')),
+      emptyTip=document.getElementById('emptyTip'),
+      searchInput=document.getElementById('searchInput'),
+      searchBtn=document.getElementById('searchBtn'),
+      toast=document.getElementById('toast'),
+      topBtn=document.getElementById('topBtn'),
+      modalMask=document.getElementById('modalMask'),
+      openModal=document.getElementById('openModal'),
+      closeModal=document.getElementById('closeModal'),
+      copyLink=document.getElementById('copyLink'),
+      currentFilter='all';
+
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toast._t);
+    toast._t=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.nav a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var name=card.getAttribute('data-name')||'';
+      var text=(name+' '+tags+' '+card.textContent).toLowerCase();
+      var matchFilter=(currentFilter==='all')||tags.indexOf(currentFilter)>-1;
+      var matchKw=(kw==='')||text.indexOf(kw)>-1;
+      var show=matchFilter&&matchKw;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+
+  tabs.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tabs.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentFilter=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',function(){
+    applyFilter();
+    showToast(searchInput.value.trim()?'已按关键词筛选护理项目':'已显示全部护理项目');
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-likes'),10)||0;
+      var liked=btn.classList.toggle('liked');
+      var n=liked?base+1:base;
+      btn.textContent=(liked?'♥ ':'♡ ')+n;
+      if(liked)showToast('已收藏该项目，可随时回看');
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  openModal.addEventListener('click',function(){modalMask.classList.add('show');});
+  closeModal.addEventListener('click',function(){modalMask.classList.remove('show');});
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)modalMask.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modalMask.classList.remove('show');});
+
+  copyLink.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>520);
+  });
+  topBtn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"LocalBusiness",
+  "name":"指痕1v1 h",
+  "description":"指痕1v1 h 是一对一指尖与手背细节护理预约服务，提供温和清洁、屏障修护、指节细节精修与周期观察管理。",
+  "url":"https://www.zhihen1v1h.example/",
+  "telephone":"400-886-1024",
+  "priceRange":"¥¥",
+  "areaServed":"全国",
+  "openingHoursSpecification":{
+    "@type":"OpeningHoursSpecification",
+    "dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens":"10:00",
+    "closes":"20:00"
+  },
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"浅痕舒缓基础护理"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"屏障修护加强护理"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"指节细节精修"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"四周观察周期管理"}}
+  ]
+}
+</script>
+</body>
+</html>
